@@ -1,0 +1,41 @@
+==============================================
+     GENOMIC SEQUENCE INTELLIGENCE - GSIS     
+==============================================
+
+		DATA QUALITY
+	=====================
+
+Records loaded                104
+Empty records                   4
+Invalid sequences               6
+Duplicate sequences             3
+Unique valid sequences         91
+
+		SEQUENCE STATISTICS
+	=============================
+
+Total sequences                91
+Total bases                15,256 bp
+Shortest sequence              91 bp
+Longest sequence              240 bp
+Mean length                167.65 bp
+
+		NUCLEOTIDE COMPOSITION
+	===============================
+
+Adenine (A):       3409
+Guanine (G):       3669
+Thymine (T):       3485
+Cytosine (C):      4693
+
+GC CONTENT:      54.81%
+AT CONTENT:      45.19%
+
+		GC CONTENT CLASSIFICATION
+	==================================
+
+GC content:             19
+Moderate GC content:    27
+High GC content:        45
+
+		====== ANALYSIS SUCCESSFUL! ======
